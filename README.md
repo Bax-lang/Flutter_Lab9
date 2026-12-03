@@ -1,17 +1,30 @@
-# slot_machine_saidov
+# Лабораторная работа №9. Flutter: StatefulWidget и управление состоянием
 
-A new Flutter project.
+**Выполнил:** Саидов Б. М.  
+**Группа:** ИСП-243  
+**Дата сдачи:** 03.12.2026  
 
-## Getting Started
+## Что изучили
+* Разобрался в отличиях между `StatelessWidget` и `StatefulWidget`, а также в устройстве класса `State`.
+* Научился обновлять интерфейс приложения при изменении данных с помощью метода `setState()`.
+* Освоил подключение локальных изображений (assets) через конфигурационный файл `pubspec.yaml`.
+* Научился обрабатывать нажатия кнопок (`ElevatedButton`, `TextButton`) и блокировать их при определённых условиях.
+* Реализовал асинхронную анимацию вращения барабанов с использованием `Future`, `async/await` и `AnimatedSwitcher`.
 
-This project is a starting point for a Flutter application.
+## Скриншот финального приложения
+![Скриншот слот-машины](img/final_Saidov.png)
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Инструкция по запуску
+1. Клонировать репозиторий:
+   ```bash
+   git clone https://github.com
+   ```
+2. Перейти в папку проекта и установить зависимости:
+   ```bash
+   cd slot_machine_saidov
+   flutter pub get
+   ```
+3. Запустить приложение в браузере Chrome:
+   ```bash
+   flutter run -d chrome
+   ```
